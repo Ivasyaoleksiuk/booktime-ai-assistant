@@ -1,0 +1,11 @@
+{
+  "name": "BookTime AI Concierge",
+  "description": "Smart AI assistant for searching and booking local services (beauty, restaurants, and more).",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered search",
+    "Service booking"
+  ]
+}
